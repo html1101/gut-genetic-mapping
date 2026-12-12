@@ -21,7 +21,7 @@ RANDOM_SEED = 20_261_201
 def load_inputs(root: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Load association hits and the OTU-to-taxonomy lookup table."""
     root = Path(root)
-    hits_path = root / "analysis" / SIGNIFICANT_HITS_FILE
+    hits_path = root / "results" / SIGNIFICANT_HITS_FILE
     taxonomy_path = root / "reference_code" / "Data" / "phenotypes" / TAXONOMY_FILE
     if not hits_path.is_file():
         raise FileNotFoundError(f"Association results not found: {hits_path}")
@@ -326,7 +326,8 @@ def run_analysis(
 
     membership_frame = pd.concat(memberships, ignore_index=True)
     test_frame = pd.concat(taxonomy_tests, ignore_index=True)
-    analysis_dir = root / "analysis"
-    membership_frame.to_csv(analysis_dir / "bacterial_host_response_clusters.csv", index=False)
-    test_frame.to_csv(analysis_dir / "bacterial_host_response_taxonomy_test.csv", index=False)
+    results_dir = root / "results"
+    results_dir.mkdir(parents=True, exist_ok=True)
+    membership_frame.to_csv(results_dir / "bacterial_host_response_clusters.csv", index=False)
+    test_frame.to_csv(results_dir / "bacterial_host_response_taxonomy_test.csv", index=False)
     return membership_frame, test_frame, silhouette_tables

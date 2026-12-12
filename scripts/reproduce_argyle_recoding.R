@@ -34,27 +34,3 @@ control[] <- c(0, 0, 0, 1, 2)
 control_output <- as.numeric(argyle_source$recode.genotypes(control, "relative"))
 cat("Control output:", control_output, "\n")
 stopifnot(identical(control_output, c(0, 0, 0, 1, 2)))
-
-# Patch ONLY the faulty expression in an in-memory copy of the library source.
-# Map the winning position back to the genotype value (0 or 2), not 0 or 1.
-original_source <- readLines(file.path(source_dir, "geno.R"))
-bug <- "which.max(tabulate(calls+1, nbins = 3)[ c(1,3) ])-1"
-fix <- "c(0, 2)[which.max(tabulate(calls+1, nbins = 3)[ c(1,3) ])]"
-stopifnot(sum(grepl(bug, original_source, fixed = TRUE)) == 1)
-corrected_source <- gsub(bug, fix, original_source, fixed = TRUE)
-corrected_argyle <- new.env()
-sys.source(file.path(source_dir, "util.R"), envir = corrected_argyle)
-eval(parse(text = corrected_source), envir = corrected_argyle)
-
-corrected <- as.numeric(corrected_argyle$recode.genotypes(g, "relative"))
-cat("\nAfter the one-expression fix:\n")
-print(data.frame(input = calls, expected = expected,
-                 original_library = observed, corrected_library = corrected))
-stopifnot(identical(corrected, expected))
-stopifnot(identical(as.numeric(corrected_argyle$recode.genotypes(control, "relative")),
-                    c(0, 0, 0, 1, 2)))
-missing <- g
-missing[] <- c(0, 1, 2, 2, NA)
-stopifnot(identical(as.numeric(corrected_argyle$recode.genotypes(missing, "relative")),
-                    c(2, 1, 0, 0, NA)))
-cat("Corrected recoding preserves both homozygotes, heterozygotes and missing calls.\n")

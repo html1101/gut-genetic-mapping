@@ -1,0 +1,12 @@
+{
+  "seconds": {
+    "dense": 54.09896921199834,
+    "fast": 8.33620677199724
+  },
+  "speedup": 6.489638596025008,
+  "max_statistic_difference": 2.589805681019186e-08,
+  "test_rows": 104,
+  "markers_supplied": 40,
+  "four_worker_seconds_for_four_batches": 16.175188827997772,
+  "combined_speedup_against_serial_dense": 13.378259700649174
+}

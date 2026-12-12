@@ -12,6 +12,7 @@ DEST = ROOT / 'data/external'
 FIELDS = 'run_accession,sample_accession,sample_alias,experiment_title,library_strategy,library_source,library_layout,read_count,base_count,fastq_ftp,fastq_md5,fastq_bytes'
 SOURCES = {
     'elife-75419-supp1-v1.xlsx': 'https://cdn.elifesciences.org/articles/75419/elife-75419-supp1-v1.xlsx',
+    'elife-75419-supp3-v1.xlsx': 'https://cdn.elifesciences.org/articles/75419/elife-75419-supp3-v1.xlsx',
     'PRJNA759194_runs.tsv': 'https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA759194&result=read_run&fields='+FIELDS+'&format=tsv',
     'published_figure1.jpg': 'https://iiif.elifesciences.org/lax/75419%2Felife-75419-fig1-v1.tif/full/1500,/0/default.jpg',
 }

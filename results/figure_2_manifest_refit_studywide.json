@@ -1,0 +1,29 @@
+{
+  "version": "python-loco-refit-maf-gc-v2",
+  "threshold": 1.2963938985519336e-08,
+  "inputs": {
+    "genotypes/all_genotypes_all_samples.Rdata": "d87705114b7ec8dfa55701faf173c29b676c666d858e8ddf204878b6c03b5c1b",
+    "genotypes/clean_f2.bed": "eba95b1d2d38bab06f15495f97a25e8dbefe4020a388694421aa25e473872398",
+    "genotypes/clean_f2.bim": "98f987f6b624c648a59e804f889cdb9d585990cd94634b0ac001372983e41166",
+    "genotypes/clean_f2.fam": "2e39279c05d95019eb5a156366e18bc62845447beaa2a25f8726243d2b3593a9",
+    "genotypes/hybrid_f2_5.bed": "df2961c55ed1ec547f52fb27b77b25d28e72091c5045395c68aa53b4a4fa6436",
+    "genotypes/hybrid_f2_5.bim": "58296e46a86bebb3d9089aaae1ca3096f0fe38fd8986f4832393a7145bb96a39",
+    "genotypes/hybrid_f2_5.fam": "4bb4a4d4585667a7e54250ed0889f02b11e3c2330382a16918cbac4405470ef5",
+    "genotypes/preLDpruneSNPs.Rdata": "ff0ef54c198c219a22a12d3e9decb26f71042a6a1bcb2146d387485fa2747f67",
+    "phenotypes/class_table_f2_core.csv": "d0798b79fd7e19fd7d986d18829dec94de899edfc2606afea29f3222f9f94476",
+    "phenotypes/class_tax_table_f2_core.csv": "ae2d8b4bc995d2e774a912258560efd5876ab3c2d9cca109a3423bb212962997",
+    "phenotypes/family_table_f2_core.csv": "64ceda3a7b9fdaf4ad73cb1396da9e8be244a0efdc0a90bb056fae57b48dd40a",
+    "phenotypes/family_tax_table_f2_core.csv": "f70e0d8f3ec5db04110463033854792b834f6ee6449a4d96bd08c62b6ea31dc1",
+    "phenotypes/genus_table_f2_core.csv": "bc15efe421c1465224a375f15c2ff144fef0d963d42ec0854168f0a898bd6d17",
+    "phenotypes/genus_tax_table_f2_core.csv": "72c709a01280c7197795901b2dee5d7c7ff62d13cc5a4d21376d781a17f36c98",
+    "phenotypes/order_table_f2_core.csv": "6519ff4cde99157b3098346e38e2029add619751c2698613a7d80912ebb34e2c",
+    "phenotypes/order_tax_table_f2_core.csv": "2bd032bea7d63db0cbc0093d0c1a373ea13c143896be60afeed32f83b5a9f33e",
+    "phenotypes/otu_table_f2_core.csv": "fac68b3dd67097a2f1b8c18c59271fa98bea550ca4c330667afd36c047c97211",
+    "phenotypes/otu_table_f2_core_old.csv": "7479dc3c1a3b014a8e4308dba0a2379e698eb68ec1da9d2cd09eb156d21d7994",
+    "phenotypes/otu_tax_table_f2_core.csv": "19f5202be0783bf3eacf361eeb3c308bf10228c1d4655169025aba6cd578e1ec",
+    "phenotypes/phylum_table_f2_core.csv": "f43155c1b497e58ad9cb8a7287fef52e9b8e0347a77b29558543c3b4473e2daf",
+    "phenotypes/phylum_tax_table_f2_core.csv": "2d51bf614c21a05f33881fce52ed47869b90bb3043af447aca8e8cf9e0d273ad",
+    "trait.list.dna.csv": "b8ba26f07d663141b0e03a801466ac6d48c77344f1cddf945a1b2756beff3924",
+    "trait.list.rna.csv": "96c50149e17bcdbab7af6d2be9a0cb163149dfc03c7f889c7264f253a0a13ce4"
+  }
+}
