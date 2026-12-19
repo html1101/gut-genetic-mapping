@@ -1,4 +1,12 @@
-# Reproduction of Gut Microbiome Heritability Paper
+# Investigating the Genetic Architecture of Host-Microbe Interactions
+
+## Data, Code, etc.
+
+The final write-up is available [here](./Genetic_Architecture_of_Host_Microbe_Interactions__02_544_-5.pdf)! The reproductions and extensions in Python are available in the `analysis` folder.
+
+## Reproduction of Gut Microbiome Heritability Paper
+
+The first part of this analysis is a reproduction of this [eLife paper](https://elifesciences.org/articles/75419). This also includes a bacterial clustering analysis, look at the paper (linked above) for more information!
 
 Link to paper [here](https://elifesciences.org/articles/75419)! Figure 1 reproduction is [here](https://github.com/html1101/gut-genetic-mapping/blob/main/analysis/figure_1.ipynb).
 
